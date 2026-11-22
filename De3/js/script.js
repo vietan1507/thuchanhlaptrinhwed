@@ -16,7 +16,7 @@ form.addEventListener("submit", function (e) {
   }
 
   // Kiểm tra email
-  if (!/^[a-z0-9._%+-]+@[a-z0-9-]+(\.[a-z0-9-]+)+$/i.test(email)) {
+  if (!/^[a-z0-9._%+-]+@[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(email)) {
     alert("Email sai định dạng!");
     return;
   }
